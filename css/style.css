@@ -1,0 +1,977 @@
+/* TODO --- Start Global Styles ---*/
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+}
+
+::selection {
+  background-color: #f54545;
+  color: white;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  padding-block: 25px;
+}
+
+.padding-section {
+  padding: 50px 20px;
+}
+
+.active {
+  color: black !important;
+  border-bottom: 1px solid #d81313;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+.main-headings {
+  text-align: center;
+  padding-block: 15px;
+}
+
+.main-headings h2 {
+  text-transform: uppercase;
+  font-family: "Inter", sans-serif;
+  color: #7f7f90;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.main-headings p {
+  color: #212529;
+  font-family: Amatic SC;
+  font-size: 50px;
+  margin: 0;
+}
+
+.main-headings p span {
+  color: #d81313;
+}
+/* TODO --- End Global Styles ---*/
+.hero {
+  min-height: 100vh;
+  background-color: #eee;
+}
+/* Start Navbar Styles */
+nav {
+  background-color: #fff;
+  box-shadow: #0000001b 0px 0px 14px 0px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999999;
+}
+
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 5px;
+}
+
+nav .container .nav-logo {
+  padding-top: 5px;
+}
+
+nav .container .nav-logo a {
+  text-decoration: none;
+  color: #212529;
+  font-size: 30px;
+  font-weight: 700;
+  position: relative;
+}
+
+nav .container .nav-logo a::after {
+  content: ".";
+  color: #d81313;
+  position: absolute;
+  bottom: -10%;
+  right: -5%;
+  display: block;
+  font-size: 40px;
+}
+
+nav .container .nav-links ul {
+  list-style: none;
+  display: flex;
+}
+
+nav .container .nav-links ul li:not(:last-child) {
+  padding-right: 25px;
+}
+
+nav .container .nav-links ul li:hover a {
+  color: black !important;
+}
+
+nav .container .nav-links ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 17px;
+  transition: border-bottom 0.4s;
+  position: relative; /* مهم علشان ال ::after */
+}
+
+nav .container .nav-links ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px; /* المسافة تحت النص */
+  width: 0%;
+  height: 2px;
+  background-color: #ce1212;
+  transition: width 0.4s ease;
+}
+
+nav .container .nav-links ul li a:hover::after {
+  width: 100%; /* الخط يفرش كله */
+}
+
+nav .container .nav-mode {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav .container .nav-mode i {
+  color: #212529;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+nav .container .burger-menu {
+  display: none;
+}
+
+nav .container .burger-menu i {
+  color: #212529;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+/* End Navbar Styles */
+/* Start Header Styles */
+
+header {
+  /* background-color: tomato; */
+  min-height: calc(100vh - 95px); /* يغطي الشاشة كلها ماعدا ارتفاع الـ navbar */
+  margin-top: 95px; /* ارتفاع الـ navbar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header .container {
+  /* background-color: teal; */
+  width: 90%;
+  padding: 0;
+}
+
+header .container .header-content {
+  /* background-color: tan; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .container .header-content .header-info {
+  /* background-color: aqua; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 40%;
+}
+
+header .container .header-content .header-info h2 {
+  color: #37373f;
+  font-family: "Amatic SC", sans-serif;
+  font-weight: 700;
+  font-size: 65px;
+}
+
+header .container .header-content .header-info p {
+  color: #4f4f5a;
+  margin-bottom: 30px;
+}
+
+header .container .header-content .header-info .btn-group {
+  /* background-color: blue; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+header .container .header-content .header-info .btn-group .book-btn:hover {
+  cursor: pointer;
+}
+
+header .container .header-content .header-info .btn-group .book-btn a {
+  color: white;
+  text-decoration: none;
+  background-color: #d81313;
+  border-radius: 0px 681px 681px;
+  font-size: 15px;
+  padding: 10px 25px;
+  transition: 0.3s;
+}
+
+header .container .header-content .header-info .btn-group .book-btn a:hover {
+  background-color: #a50f0f;
+}
+
+header .container .header-content .header-info .btn-group .watch-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .container .header-content .header-info .btn-group .watch-btn:hover {
+  cursor: pointer;
+}
+
+header .container .header-content .header-info .btn-group .watch-btn .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+  background-image: linear-gradient(
+    to right,
+    rgb(206, 18, 18) 0px,
+    rgb(206, 18, 18) 50%,
+    rgba(0, 0, 0, 0) 50%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  border-radius: 50%;
+  color: #212529;
+}
+
+header
+  .container
+  .header-content
+  .header-info
+  .btn-group
+  .watch-btn
+  .icon
+  .inner {
+  background-color: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header
+  .container
+  .header-content
+  .header-info
+  .btn-group
+  .watch-btn
+  .icon
+  .inner
+  i {
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+header
+  .container
+  .header-content
+  .header-info
+  .btn-group
+  .watch-btn:hover
+  .icon
+  .inner
+  i {
+  color: #d81313;
+}
+
+header .container .header-content .header-info .btn-group .watch-btn a {
+  color: #212529;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+header .container .header-content .header-info .btn-group .watch-btn:hover a {
+  color: #d81313;
+}
+
+header .container .header-content .header-image {
+  /* background-color: brown; */
+  width: 40%;
+}
+
+header .container .header-image img {
+  width: 100%;
+  display: block;
+}
+
+/* End Header Styles */
+
+/* TODO --- Start Professional Styles ---*/
+
+.professional .container {
+  width: 90%;
+}
+
+.professional .container .professional-cards {
+  /* background-color: blue; */
+  display: flex;
+  flex-wrap: wrap;
+  padding-block: 15px;
+}
+
+.professional .container .professional-cards .chef-card {
+  /*background-color: aqua;
+  */
+  width: 33.33%;
+  text-align: center;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: transform 0.4s;
+}
+
+.professional .container .professional-cards .chef-card:hover {
+  transform: scale(1.05);
+  -webkit-transform: scale(1.05);
+  -moz-transform: scale(1.05);
+  -ms-transform: scale(1.05);
+  -o-transform: scale(1.05);
+}
+
+.professional .container .professional-cards .chef-card .inner {
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  margin: 15px;
+}
+
+.professional .container .professional-cards .chef-card .chef-image {
+  /* background-color: yellow; */
+  width: 100%;
+  border-radius: 15px;
+  position: relative;
+}
+
+.professional .container .professional-cards .chef-card .chef-image img {
+  width: 100%;
+  display: block;
+  border-radius: 15px;
+}
+
+.professional .container .professional-cards .chef-card .layer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  /* margin-top: -60px; يتحكم في مكان الموجة بالنسبة للصورة */
+  z-index: 1;
+}
+
+.professional .container .professional-cards .chef-card .layer svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.professional .container .professional-cards .chef-card .chef-content {
+  /* background-color: brown; */
+  padding: 15px;
+}
+
+.professional .container .professional-cards .chef-card .chef-content h3 {
+  color: #212529;
+  font-family: "Inter", sans-serif;
+  font-size: 18.72px;
+  font-weight: 700;
+}
+
+.professional .container .professional-cards .chef-card .chef-content span {
+  color: #7f7f90;
+  display: inline-block;
+  font-size: 14px;
+}
+
+.professional .container .professional-cards .chef-card .chef-content p {
+  color: #7f7f90;
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+}
+
+.professional .container .professional-cards .chef-card .inner .chef-icons {
+  background-color: #eeeeeeef;
+  color: #7f7f90;
+  padding: 10px;
+  border-radius: 10px;
+  position: absolute;
+  top: 10%;
+  right: 5%;
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transform: translateX(200%);
+  transition: transform 0.3s 0.4s;
+}
+
+.professional
+  .container
+  .professional-cards
+  .chef-card
+  .inner
+  .chef-icons
+  i:hover {
+  color: #212529;
+}
+
+.professional
+  .container
+  .professional-cards
+  .chef-card:hover
+  .inner
+  .chef-icons {
+  transform: translateX(0);
+}
+/* TODO --- End Professional Styles --- */
+
+/* TODO --- Start Gallery Styles --- */
+.gallery {
+  background-color: #eee;
+}
+
+.gallery .container {
+  width: 90%;
+}
+
+.gallery .container .gallery-cards {
+  columns: 3;
+  gap: 0;
+  column-gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery .container .gallery-cards .gallery-card {
+  border: 3px solid #fff;
+  margin-bottom: 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery .container .gallery-cards .gallery-card .gallery-card-image img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.gallery .container .gallery-cards .gallery-card:hover .gallery-card-image img {
+  transform: scale(1.2);
+}
+
+.gallery .container .gallery-cards .gallery-card .gallery-card-info {
+  background-color: rgba(0, 0, 0, 0.523);
+  padding-inline: 15px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transform: translateY(100%);
+  transition: transform 0.5s;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+.gallery .container .gallery-cards .gallery-card:hover .gallery-card-info {
+  transform: translateY(0);
+}
+
+.gallery .container .gallery-cards .gallery-card .gallery-card-info p {
+  margin: 0;
+}
+/* TODO --- End Gallery Styles ---*/
+/* TODO --- Start Contact Styles ---*/
+
+.contact .container {
+  /* background-color: blue; */
+  width: 90%;
+}
+
+.contact .container .contact-content {
+  /* background-color: yellow; */
+  margin-top: 25px;
+}
+
+.contact .container .contact-content .contact-iframe {
+  /* background-color: brown; */
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact .container .contact-content .contact-iframe iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.contact .container .contact-content .contact-ways {
+  /* background-color: teal; */
+  margin-block: 15px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.contact .container .contact-content .contact-ways .inner {
+  /* background-color: red; */  background-color: #f5f5f5;
+  width: 45%;
+  margin: 15px;
+}
+
+.contact .container .contact-content .contact-ways .contact-way {
+  /* background-color: #f5f5f5; */
+  padding: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.contact .container .contact-content .contact-ways .contact-way .contact-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #d81313;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact
+  .container
+  .contact-content
+  .contact-ways
+  .contact-way
+  .contact-icon
+  i {
+  font-size: 18px;
+}
+
+.contact
+  .container
+  .contact-content
+  .contact-ways
+  .contact-way
+  .contact-text
+  h3 {
+  color: #7d7d7d;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0px 0px 5px;
+}
+
+.contact
+  .container
+  .contact-content
+  .contact-ways
+  .contact-way
+  .contact-text
+  p {
+  margin: 0;
+  color: #212529;
+}
+
+.contact .container .contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: #00000014 0px 0px 30px 0px;
+  color: #212529;
+}
+
+.contact .container .contact-form form {
+  /* background-color: aqua; */
+  width: 100%;
+}
+
+.contact .container .contact-form form input,
+.contact .container .contact-form form textarea {
+  transition: border 0.3s;
+}
+
+.contact .container .contact-form form input:focus,
+.contact .container .contact-form form textarea:focus {
+  border: 2px solid #d81313 !important;
+  outline: none;
+}
+
+.contact .container .contact-form form .row-one {
+  /* background-color: gold; */
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.contact .container .contact-form form .row-one input {
+  background-color: #fff;
+  border-color: #e8e3e3;
+  border-style: solid;
+  border-width: 2px;
+  color: #212529;
+  font-size: 13px;
+  line-height: 20px;
+  padding: 15px;
+  width: 49%;
+}
+
+.contact .container .contact-form form .row-two {
+  margin-bottom: 15px;
+}
+
+.contact .container .contact-form form .row-two input {
+  background-color: #fff;
+  border-color: #e8e3e3;
+  border-style: solid;
+  border-width: 2px;
+  color: #212529;
+  font-size: 13px;
+  line-height: 20px;
+  padding: 15px;
+  width: 100%;
+}
+
+.contact .container .contact-form form .text-area {
+  margin-bottom: 15px;
+}
+
+.contact .container .contact-form form .text-area textarea {
+  background-color: #fff;
+  border-color: #e8e3e3;
+  border-style: solid;
+  border-width: 2px;
+  color: #212529;
+  font-size: 13px;
+  line-height: 20px;
+  padding: 15px;
+  resize: vertical;
+  width: 100% !important; /* يفرش العرض كله */
+  min-height: 150px; /* ارتفاع مبدئي */
+}
+
+.contact .container .contact-form form .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact .container .contact-form form button {
+  background-color: #d81313;
+  color: white;
+  border-color: #0000;
+  border-radius: 641px;
+  border-style: solid;
+  border-width: 2px;
+  font-size: 15px;
+  margin: 25px 0px 0px;
+  padding: 12px 40px;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.contact .container .contact-form form button:hover {
+  background-color: #a50f0f;
+}
+/* TODO --- End Contact Styles ---*/
+/* TODO --- Start Footer Styles ---*/
+footer {
+  background-image: url(../images/metal-background.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+}
+
+footer .container {
+  /* background-color: tomato; */
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  width: 85%;
+  padding-bottom: 0;
+}
+
+footer .container .about {
+  /* background-color: brown; */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-block: 25px;
+  width: 20%;
+}
+
+footer .container .about .logo {
+  /* background-color: yellow; */
+  display: flex;
+  align-items: center;
+}
+
+footer .container .about .logo .logo-img {
+  /* background-color: red; */
+  width: 45px;
+  margin-right: 15px;
+}
+
+footer .container .about .logo .logo-img img {
+  width: 100%;
+  display: block;
+}
+
+footer .container .about .logo h2 {
+  /* background-color: blue; */
+  color: #fff;
+  font-size: 30px;
+  font-weight: 700;
+  position: relative;
+}
+
+footer .container .about .logo h2::after {
+  content: ".";
+  color: #d81313;
+  position: absolute;
+  bottom: -10%;
+  right: -5%;
+  display: block;
+  font-size: 35px;
+}
+
+footer .container .about .about-text p {
+  margin: 0;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+footer .container .about .about-text h3 {
+  /* background-color: blue; */
+  text-align: center;
+  padding: 15px;
+  border-bottom: 2px solid #7d7d7d;
+  color: #fff;
+  font-size: 18.72px;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+}
+
+footer .container .about .about-social-links {
+  /* background-color: tan; */
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+}
+
+footer .container .about .about-social-links i {
+  font-size: 24px;
+  color: white;
+}
+
+footer .container .about .about-social-links i:hover {
+  cursor: pointer;
+}
+
+footer .container .subscription {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-block: 20px;
+  justify-content: space-between;
+  width: 55%;
+}
+
+footer .container .subscription .subscription-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+}
+
+footer .container .subscription .subscription-box h3 {
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 18.72px;
+  font-weight: 700;
+}
+
+footer .container .subscription .subscription-box p {
+  margin: 0;
+  color: #fff;
+}
+
+footer .container .subscription .subscription-box form {
+  display: flex;
+  gap: 5px;
+}
+
+footer .container .subscription .subscription-box form input {
+  background-color: #fff;
+  border-color: #e8e3e3;
+  border-style: solid;
+  border-width: 2px;
+  color: #212529;
+  font-family: Arial;
+  font-size: 13.3333px;
+  padding: 5px 10px;
+  width: 80%;
+}
+
+footer .container .subscription .subscription-box form input:focus {
+  outline: none;
+}
+
+footer .container .subscription .subscription-box form button {
+  background-color: #da1313;
+  border-color: #0000;
+  border-style: solid;
+  border-width: 2px;
+  color: #fff;
+  font-family: Arial;
+  font-size: 15px;
+  padding: 10px;
+  text-align: center;
+  width: 20%;
+  transition: background-color 0.3s;
+}
+
+footer .container .subscription .subscription-box form button:hover {
+  background-color: #a50f0f;
+}
+
+footer .container .subscription .quick-links {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 15px;
+}
+
+footer .container .subscription .quick-links h3 {
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 18.72px;
+  font-weight: 700;
+}
+
+footer .container .subscription .quick-links .sub-links {
+  display: flex;
+  justify-content: space-between;
+}
+
+footer .container .subscription .quick-links .sub-links ul {
+  padding: 5px;
+  margin: 0;
+  list-style: none;
+}
+
+footer .container .subscription .quick-links .sub-links ul li {
+  padding: 5px 10px;
+  color: white;
+  transition: transform 0.5s;
+}
+
+footer .container .subscription .quick-links .sub-links ul li:hover {
+  background-color: #222;
+  transform: translateX(10%);
+}
+
+footer .container .subscription .quick-links .sub-links ul li a {
+  display: inline-block;
+
+  margin-left: 5px;
+  text-decoration: none;
+  color: white;
+}
+
+footer .container .subscription .quick-links .sub-links .left-list {
+  width: 45%;
+}
+
+footer .container .subscription .quick-links .sub-links .right-list {
+  width: 45%;
+}
+
+footer .container .footer-contact-details {
+  width: 25%;
+  padding: 15px;
+}
+
+footer .container .footer-contact-details h3 {
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 18.72px;
+  font-weight: 700;
+  margin: 0px 0px 10px;
+}
+
+footer .container .footer-contact-details ul {
+  padding-left: 10px;
+  margin: 0;
+}
+
+footer .container .footer-contact-details ul li {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+footer .container .footer-contact-details ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+footer .container .footer-contact-details ul li .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .container .footer-contact-details ul li .icon i {
+  color: #ce1212;
+  font-size: 22px;
+}
+
+footer .footer-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.523);
+  z-index: -1;
+}
+/* TODO --- End Footer Styles --- */

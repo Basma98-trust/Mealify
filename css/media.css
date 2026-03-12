@@ -1,0 +1,269 @@
+/* TODO --- Media Query --- */
+
+/* MD */
+@media screen and (max-width: 768px) {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    padding: 0;
+    margin: 0;
+  }
+  .container {
+    width: 100%;
+  }
+
+  .main-headings h2 {
+    font-size: 12px;
+  }
+
+  header .container .header-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+    /* width: 100%; */
+  }
+
+  header .container .header-content .header-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    order: 1;
+  }
+
+  header .container .header-content .header-info h2 {
+    width: 100%;
+    text-align: center;
+  }
+
+  header .container .header-content .header-info p {
+    width: 100%;
+    text-align: center;
+  }
+
+  header .container .header-content .header-image {
+    width: 80%;
+  }
+
+  .professional .container {
+    width: 100%;
+  }
+  .professional .container .professional-cards {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .professional .container .professional-cards .chef-card {
+    width: 50%;
+  }
+
+  .gallery .container .gallery-cards {
+    columns: 2;
+    gap: 0;
+    row-gap: 15px;
+    column-gap: 15px;
+  }
+
+  .contact .container .contact-content .contact-ways .contact-way {
+    padding: 30px 5px;
+  }
+
+  .contact .container .contact-form {
+    padding: 10px;
+  }
+
+  .contact .container .contact-form form .row-one {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .contact .container .contact-form form .row-one input {
+    width: 100%;
+  }
+
+  footer .container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  footer .container .about {
+    width: 45%;
+    padding-inline: 25px;
+  }
+
+  footer .container .footer-contact-details {
+    width: 45%;
+    padding-block: 45px;
+  }
+
+  footer .container .footer-contact-details ul li {
+    margin-bottom: 35px;
+  }
+
+  footer .container .subscription {
+    order: 3;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+/* XS */
+@media screen and (max-width: 576px) {
+  * {
+    box-sizing: border-box;
+  }
+
+  .container {
+    width: 100%;
+    padding: 5px;
+  }
+  .main-headings p {
+    font-size: 20px;
+  }
+
+  nav .container .nav-links ul {
+    display: none;
+  }
+
+  nav .container .burger-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  header .container .header-content {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    /* width: 100%; */
+  }
+
+  header .container .header-content .header-info {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  header .container .header-content .header-info p {
+    font-size: 14px;
+  }
+
+  header .container .header-content .header-image {
+    width: 100%;
+  }
+
+  header .container .header-content .header-image img {
+    width: 100%;
+  }
+
+  .professional .container .professional-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+  }
+
+  .professional .container .professional-cards .chef-card {
+    width: 100%;
+  }
+
+  .gallery .container .gallery-cards {
+    columns: 1;
+    gap: 0;
+    row-gap: 15px;
+  }
+
+  .contact .container .contact-content {
+    padding-inline: 5px;
+  }
+  .contact .container .contact-content .contact-ways .contact-way {
+    padding-block: 5px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+
+  .contact .container .contact-content .contact-ways .inner {
+    width: 100%;
+    padding: 0;
+  }
+
+  .contact
+    .container
+    .contact-content
+    .contact-ways
+    .contact-way
+    .contact-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .contact
+    .container
+    .contact-content
+    .contact-ways
+    .contact-way
+    .contact-icon
+    i {
+    font-size: 12px;
+  }
+
+  .contact
+    .container
+    .contact-content
+    .contact-ways
+    .contact-way
+    .contact-text
+    h3 {
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .contact
+    .container
+    .contact-content
+    .contact-ways
+    .contact-way
+    .contact-text
+    p {
+    font-size: 14px;
+  }
+
+  .contact .container .contact-form {
+    padding: 10px;
+  }
+
+  .contact .container .contact-form form .row-one {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .contact .container .contact-form form .row-one input {
+    width: 100%;
+  }
+
+  footer .container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  footer .container .about {
+    width: 100%;
+  }
+
+  footer .container .subscription {
+    width: 100%;
+  }
+
+  footer .container .footer-contact-details {
+    width: 100%;
+  }
+}
